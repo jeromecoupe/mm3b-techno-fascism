@@ -1,0 +1,33 @@
+/* ==============================================
+=quote
+============================================== */
+
+@keyframes writeText {
+  from {
+    transform-origin: 0 0;
+    opacity: 0;
+    translate: 0 10px;
+    scale: 1.02;
+  }
+}
+
+.c-quote {
+  --quote-fontsize: clamp(23/16 * 1rem, 1.177rem + 1.193vi, 36/16 * 1rem);
+
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.c-quote__text {
+  margin: 0 0 1rem;
+  padding: 0;
+
+  font-weight: 350;
+  font-size: var(--quote-fontsize);
+  font-family: var(--fontstack-alt);
+  font-style: italic;
+  line-height: 1.32;
+  color: var(--color-text-highlight);
+  text-wrap: balance;
+}

@@ -1,0 +1,36 @@
+/* ==============================================
+=news
+============================================== */
+
+.c-news {
+  --news-media-size: clamp(84px, 4.528rem + 3.303vi, 120px);
+  --news-gap: 24px;
+
+  display: grid;
+  grid-template-columns: var(--news-media-size) 1fr;
+  column-gap: var(--news-gap);
+}
+
+.c-news__text {
+  align-self: center;
+}
+
+.c-news__date {
+  font-size: var(--fontsize-300);
+  color: var(--color-text-secondary);
+  margin-block-end: 6px;
+}
+
+.c-news__title {
+  font-weight: 450;
+  font-size: var(--fontsize-500);
+  line-height: 1.38;
+  color: var(--color-text-highlight);
+  margin-block-end: 0;
+  text-wrap: balance;
+}
+
+.c-news__title > a {
+  color: inherit;
+  text-decoration: none;
+}

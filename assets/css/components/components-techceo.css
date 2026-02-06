@@ -1,0 +1,54 @@
+/* ==============================================
+  =tech CEO
+  ============================================== */
+
+.c-techceo {
+  display: block;
+  transition: opacity 0.2s ease-out;
+}
+
+.c-techceo__media {
+  overflow: clip;
+  margin-block-end: 12px;
+}
+
+.c-techceo__medialink {
+  display: block;
+  position: relative;
+}
+
+.c-techceo__medialink::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: 0;
+  block-size: 100%;
+  inline-size: 100%;
+  background-color: var(--color-accent);
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: soft-light;
+
+  transition: opacity 0.2s ease-out;
+}
+
+.c-techceo__medialink:hover::before,
+.c-techceo__medialink:focus::before {
+  opacity: 1;
+}
+
+.c-techceo__name {
+  font-weight: 500;
+  font-size: var(--fontsize-600);
+  color: var(--color-text-highlight);
+  margin-block-end: 0;
+}
+
+.c-techceo__name > a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.c-techceo__company {
+  margin-block-end: 0;
+}

@@ -1,0 +1,12 @@
+/* ==============================================
+=scree reader only
+============================================== */
+
+.u-sronly {
+  clip-path: inset(50%);
+  block-size: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  inline-size: 1px;
+}

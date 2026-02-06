@@ -1,0 +1,32 @@
+/* ==============================================
+=socialmedia
+============================================== */
+
+.c-socialmedia {
+  --socialmedia-link-color: var(--color-neutral-400);
+  --socialmedia-interactive-color: var(--color-accent);
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 6px;
+}
+
+.c-socialmedia__link {
+  color: var(--socialmedia-link-color);
+  transition: color 0.2s ease-out;
+
+  &:hover {
+    color: var(--socialmedia-interactive-color);
+  }
+}
+
+.c-socialmedia__link svg,
+.c-socialmedia__link a {
+  display: block;
+}

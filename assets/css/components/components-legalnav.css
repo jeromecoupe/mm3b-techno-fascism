@@ -1,0 +1,30 @@
+/* ==============================================
+=legal navigation
+============================================== */
+
+.c-legalnav {
+  --legalnav-link-color: var(--color-text-muted);
+  --legalnav-interactive-color: var(--color-neutral-700);
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  display: inline-flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.c-legalnav__link {
+  font-size: var(--fontsize-300);
+  color: var(--legalnav-link-color);
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: var(--legalnav-interactive-color);
+  }
+}

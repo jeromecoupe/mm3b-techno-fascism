@@ -1,0 +1,18 @@
+/* ==============================================
+=fonts settings
+============================================== */
+
+:root {
+  --fontstack-main: "Overused Grotesk", "Helvetica Neue", "Helvetica", system-ui, sans-serif;
+  --fontstack-alt: "Literata", "Georgia", serif;
+
+  --fontsize-100: calc(13 / 16 * 1rem);
+  --fontsize-200: calc(14 / 16 * 1rem);
+  --fontsize-300: calc(16 / 16 * 1rem);
+  --fontsize-400: calc(18 / 16 * 1rem);
+  --fontsize-500: calc(20 / 16 * 1rem);
+  --fontsize-600: clamp(20/16 * 1rem, 1.19rem + 0.275vi, 23/16 * 1rem);
+  --fontsize-700: clamp(23/16 * 1rem, 1.377rem + 0.275vi, 26/16 * 1rem);
+  --fontsize-800: clamp(26/16 * 1rem, 1.565rem + 0.275vi, 29/16 * 1rem);
+  --fontsize-900: clamp(29/16 * 1rem, 1.752rem + 0.275vi, 32/16 * 1rem);
+}

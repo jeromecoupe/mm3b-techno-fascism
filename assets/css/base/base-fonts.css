@@ -1,0 +1,27 @@
+/* ==============================================
+=fonts
+============================================== */
+
+@font-face {
+  font-family: "Overused Grotesk";
+  src: url("../../fonts/overused_grotesk_variable.woff2") format("woff2-variations");
+  src: url("../../fonts/overused_grotesk_variable.woff2") format("woff2") tech("variations");
+  font-style: normal italic;
+  font-weight: 300 900;
+}
+
+@font-face {
+  font-family: "Literata";
+  src: url("../../fonts/literata_variable.woff2") format("woff2-variations");
+  src: url("../../fonts/literata_variable.woff2") format("woff2") tech("variations");
+  font-style: normal;
+  font-weight: 200 900;
+}
+
+@font-face {
+  font-family: "Literata";
+  src: url("../../fonts/literata_italic_variable.woff2") format("woff2-variations");
+  src: url("../../fonts/literata_italic_variable.woff2") format("woff2") tech("variations");
+  font-style: italic;
+  font-weight: 200 900;
+}

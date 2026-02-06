@@ -1,0 +1,19 @@
+/* ==============================================
+=Scroll Linked animations
+============================================== */
+
+[data-scroll-animation] {
+  animation-timeline: view();
+  animation-fill-mode: both;
+  animation-timing-function: ease-out;
+  animation-range: entry 0% cover 30%;
+}
+
+[data-scroll-animation="slideUp"] {
+  --y: 120px;
+  animation-name: slideUp;
+}
+
+[data-scroll-animation="appear"] {
+  animation-name: appear;
+}

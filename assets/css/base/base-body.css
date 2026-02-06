@@ -1,0 +1,13 @@
+/* ==============================================
+=body
+============================================== */
+
+body {
+  margin: 0;
+  padding: 0;
+  min-block-size: 100dvh;
+  font-size: var(--fontsize-400);
+
+  background-color: var(--color-surface-primary);
+  color: var(--color-text-primary);
+}

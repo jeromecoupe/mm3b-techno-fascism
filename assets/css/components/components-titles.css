@@ -1,0 +1,23 @@
+/* ==============================================
+=titles
+============================================== */
+
+.c-suptitle {
+  font-weight: 600;
+  font-size: var(--fontsize-200);
+  text-transform: uppercase;
+  margin-block-end: 6px;
+  color: var(--color-accent);
+  letter-spacing: 6%;
+}
+
+:where(.c-h1, .c-h2, .c-h3, .c-h4) {
+  font-weight: 500;
+  line-height: 1.32;
+  color: var(--color-text-highlight);
+  text-wrap: balance;
+}
+
+.c-h2 {
+  font-size: var(--fontsize-900);
+}

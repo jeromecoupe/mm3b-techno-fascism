@@ -1,0 +1,35 @@
+/* ==============================================
+=slider
+============================================== */
+
+.c-slider {
+  display: block;
+}
+
+.c-slider__track {
+  --slider-gap: 18px;
+  --slider-slide-maxsize: 300px;
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-block-end: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(var(--slider-slide-maxsize), 90%), var(--slider-slide-maxsize)));
+  grid-auto-columns: min(var(--slider-slide-maxsize), 90%);
+  grid-auto-flow: column;
+  gap: var(--slider-gap);
+
+  overflow-inline: scroll;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.2) transparent;
+  scroll-snap-type: x mandatory;
+
+  container-type: scroll-state;
+  container-name: slider;
+}
+
+.c-slider__item {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}

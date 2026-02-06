@@ -1,0 +1,52 @@
+/* ==============================================
+=dyptich
+============================================== */
+
+.c-dyptich {
+  --dyptich-gap: 18px;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "a"
+    "b";
+  grid-gap: var(--dyptich-gap);
+
+  @media (width >= 750px) {
+    --dyptich-gap: 60px;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-areas: "a b";
+  }
+
+  @media (width >= 1024px) {
+    --dyptich-gap: 18px;
+
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-template-areas: ". a a a a a . b b b b b";
+  }
+}
+
+.c-dyptich__text {
+  grid-area: a;
+}
+
+.c-dyptich__media {
+  grid-area: b;
+}
+
+.c-dyptich--reverse {
+  @media (width >= 750px) {
+    grid-template-areas: "b a";
+  }
+
+  @media (width >= 1024px) {
+    grid-template-areas: "b b b b b . a a a a a .";
+  }
+}
+
+.c-dyptich--center {
+  & .c-dyptich__text {
+    align-self: center;
+  }
+}

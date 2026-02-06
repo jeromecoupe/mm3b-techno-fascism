@@ -1,0 +1,36 @@
+/* ==============================================
+=author
+============================================== */
+
+.c-author {
+  --author-gap: 12px;
+  --author-image-size: 60px;
+
+  display: inline-grid;
+  grid-template-columns: var(--author-image-size) 1fr;
+  column-gap: var(--author-gap);
+  text-align: start;
+}
+
+.c-author__image {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+
+  border-radius: 999px;
+}
+
+.c-author__text {
+  align-self: center;
+  font-size: var(--fontsize-300);
+}
+
+.c-author__name {
+  color: var(--color-text-highlight);
+  font-weight: 500;
+  margin: 0;
+}
+
+.c-author__function {
+  margin: 0;
+}

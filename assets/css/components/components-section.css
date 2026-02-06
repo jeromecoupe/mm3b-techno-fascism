@@ -1,0 +1,9 @@
+/* ==============================================
+=section
+============================================== */
+
+.c-section {
+  --section-padding: clamp(42px, 1.3rem + 6.055vi, 108px);
+
+  padding-block: var(--section-padding);
+}

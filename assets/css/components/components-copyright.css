@@ -1,0 +1,9 @@
+/* ==============================================
+=copyright
+============================================== */
+
+.c-copyright {
+  margin: 0;
+  font-size: var(--fontsize-300);
+  color: var(--color-text-muted);
+}

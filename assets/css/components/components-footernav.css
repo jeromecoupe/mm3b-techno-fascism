@@ -1,0 +1,29 @@
+/* ==============================================
+=footer navigation
+============================================== */
+
+.c-footernav {
+  --footernav-link: var(--color-text-highlight);
+  --footernav-link-interactive: var(--color-neutral-600);
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.c-footernav__link {
+  color: var(--footernav-link);
+  text-decoration: none;
+
+  transition: color 0.2s ease-out;
+
+  &:hover,
+  &:focus {
+    color: var(--footernav-link-interactive);
+    text-decoration: none;
+  }
+}
