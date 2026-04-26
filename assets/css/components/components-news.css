@@ -3,12 +3,37 @@
 ============================================== */
 
 .c-news {
+  --underline-color: transparent;
   --news-media-size: clamp(84px, 4.528rem + 3.303vi, 120px);
   --news-gap: 24px;
+}
 
+.c-news__link {
   display: grid;
   grid-template-columns: var(--news-media-size) 1fr;
   column-gap: var(--news-gap);
+  text-decoration: none;
+}
+
+.c-news__media {
+  position: relative;
+  align-self: start;
+}
+
+.c-news__media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--color-accent);
+  mix-blend-mode: overlay;
+  opacity: 0;
+
+  transition: opacity 0.2s ease-out;
+}
+
+a:focus .c-news__media::before,
+a:hover .c-news__media::before {
+  opacity: 1;
 }
 
 .c-news__text {
@@ -22,15 +47,12 @@
 }
 
 .c-news__title {
-  font-weight: 450;
+  font-weight: 500;
   font-size: var(--fontsize-500);
   line-height: 1.38;
   color: var(--color-text-highlight);
   margin-block-end: 0;
   text-wrap: balance;
-}
 
-.c-news__title > a {
-  color: inherit;
   text-decoration: none;
 }

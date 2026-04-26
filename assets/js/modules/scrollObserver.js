@@ -8,12 +8,12 @@ const observerOptions = {
 function handeIntersection(entries, observer) {
   entries.forEach((entry) => {
     let el = entry.target;
-    let cssClass = el.dataset.scrollobserverAnimation;
+    let animationClass = el.dataset.scrollobserverAnimation;
     if (!entry.isIntersecting) {
-      el.classList.add(cssClass);
+      el.classList.add(animationClass);
     }
     if (entry.isIntersecting) {
-      el.setAttribute("data-inview", "true");
+      el.classList.add("is-inview");
       observer.unobserve(el);
     }
   });

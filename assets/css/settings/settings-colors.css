@@ -3,6 +3,8 @@
 ============================================== */
 
 :root {
+  color-scheme: light dark;
+
   --color-neutral-100: hsl(0, 4%, 5%);
   --color-neutral-200: hsl(0, 4%, 12%);
   --color-neutral-300: hsl(0, 4%, 30%);
@@ -17,14 +19,43 @@
   --color-pink-dark: hsl(301, 92%, 30%);
   --color-pink-light: hsl(301, 92%, 84%);
 
-  --color-accent: var(--color-pink);
+  --color-red: hsl(17, 70%, 54%);
+  --color-red-dark: hsl(17, 70%, 42%);
+  --color-red-light: hsl(17, 70%, 84%);
+
+  --color-accent: light-dark(var(--color-red), var(--color-pink));
   --color-accent-dark: var(--color-pink-dark);
   --color-accent-light: var(--color-pink-light);
 
-  --color-surface-primary: var(--color-neutral-100);
+  --color-surface-primary: light-dark(
+    var(--color-neutral-900),
+    var(--color-neutral-100)
+  );
 
-  --color-text-primary: var(--color-neutral-700);
-  --color-text-secondary: var(--color-neutral-500);
-  --color-text-muted: var(--color-neutral-400);
-  --color-text-highlight: white;
+  --color-text-primary: light-dark(
+    var(--color-neutral-300),
+    var(--color-neutral-700)
+  );
+  --color-text-secondary: light-dark(
+    var(--color-neutral-500),
+    var(--color-neutral-500)
+  );
+  --color-text-muted: light-dark(
+    var(--color-neutral-500),
+    var(--color-neutral-400)
+  );
+  --color-text-highlight: light-dark(var(--color-neutral-100), white);
+
+  --color-border-primary: light-dark(
+    rgba(0, 0, 0, 0.18),
+    rgba(255, 255, 255, 0.18)
+  );
+}
+
+[color-scheme="dark"] {
+  color-scheme: dark;
+}
+
+[color-scheme="light"] {
+  color-scheme: light;
 }

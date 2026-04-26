@@ -3,7 +3,7 @@
 ============================================== */
 
 .c-accordion {
-  --accordion-border-color: rgba(255, 255, 255, 0.12);
+  --accordion-border-color: var(--color-border-primary);
   --accordion-icon-size: 24px;
   --accordion-transition-duration: 0.5s;
 
@@ -38,36 +38,21 @@
   text-box-trim: trim-both;
 }
 
-.c-accordion__more,
-.c-accordion__less {
+.c-accordion__icon {
   inline-size: var(--accordion-icon-size);
   block-size: var(--accordion-icon-size);
   grid-area: icon;
-}
 
-.c-accordion__more {
-  opacity: 1;
-  transition: opacity var(--accordion-transition-duration);
+  transition: rotate 0.2s ease-out;
 
   [open] & {
-    opacity: 0;
-  }
-}
-
-.c-accordion__less {
-  opacity: 0;
-  rotate: 360deg;
-
-  transition: all var(--accordion-transition-duration);
-
-  [open] & {
-    opacity: 1;
-    rotate: 0deg;
+    rotate: 135deg;
   }
 }
 
 .c-accordion__content {
   font-size: var(--fontsize-300);
+  color: var(--color-text-secondary);
   padding-block-end: 1em;
 }
 

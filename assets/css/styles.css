@@ -1,43 +1,42 @@
 @layer settings, base, objects, layout, components, utilities;
 
 /* SETTINGS */
-@import "./settings/settings-fonts.css" layer(settings);
-@import "./settings/settings-grid.css" layer(settings);
-@import "./settings/settings-colors.css" layer(settings);
+@import "settings/settings-fonts.css" layer(settings);
+@import "settings/settings-grid.css" layer(settings);
+@import "settings/settings-colors.css" layer(settings);
 
 /* BASE */
-@import "./base/base-reset.css" layer(base);
-@import "./base/base-fonts.css" layer(base);
-@import "./base/base-body.css" layer(base);
-@import "./base/base-html.css" layer(base);
-@import "./base/base-animations.css" layer(base);
+@import "base/base-reset.css" layer(base);
+@import "base/base-fonts.css" layer(base);
+@import "base/base-body.css" layer(base);
+@import "base/base-html.css" layer(base);
+@import "base/base-animations.css" layer(base);
 
 /* LAYOUT */
-@import "./layout/layout-container.css" layer(layout);
-@import "./layout/layout-grid.css" layer(layout);
+@import "layout/layout-container.css" layer(layout);
+@import "layout/layout-grid.css" layer(layout);
 
 /* OBJECTS */
-@import "./objects/objects-fluidimage.css" layer(objects);
+@import "objects/objects-fluidimage.css" layer(objects);
 
 /* COMPONENTS */
-@import "./components/components-dyptich.css" layer(components);
-@import "./components/components-section.css" layer(components);
-@import "./components/components-author.css" layer(components);
-@import "./components/components-quote.css" layer(components);
-@import "./components/components-pagebanner.css" layer(components);
-@import "./components/components-titles.css" layer(components);
-@import "./components/components-news.css" layer(components);
-@import "./components/components-slider.css" layer(components);
-@import "./components/components-techceo.css" layer(components);
-@import "./components/components-accordion.css" layer(components);
-@import "./components/components-lead.css" layer(components);
-@import "./components/components-scroll-animations.css" layer(components);
-@import "./components/components-scrollobserver-animations.css" layer(components);
-@import "./components/components-sitefooter.css" layer(components);
-@import "./components/components-socialmedia.css" layer(components);
-@import "./components/components-footernav.css" layer(components);
-@import "./components/components-copyright.css" layer(components);
-@import "./components/components-legalnav.css" layer(components);
+@import "components/components-dyptich.css" layer(components);
+@import "components/components-section.css" layer(components);
+@import "components/components-author.css" layer(components);
+@import "components/components-quote.css" layer(components);
+@import "components/components-pagebanner.css" layer(components);
+@import "components/components-titles.css" layer(components);
+@import "components/components-news.css" layer(components);
+@import "components/components-slider.css" layer(components);
+@import "components/components-techceo.css" layer(components);
+@import "components/components-accordion.css" layer(components);
+@import "components/components-lead.css" layer(components);
+@import "components/components-scrolltrigger-animations.css" layer(components);
+@import "components/components-sitefooter.css" layer(components);
+@import "components/components-socialmedia.css" layer(components);
+@import "components/components-footernav.css" layer(components);
+@import "components/components-copyright.css" layer(components);
+@import "components/components-legalnav.css" layer(components);
 
 /* UTILITIES */
-@import "./utilities/utilities-sronly.css" layer(utilities);
+@import "utilities/utilities-sronly.css" layer(utilities);

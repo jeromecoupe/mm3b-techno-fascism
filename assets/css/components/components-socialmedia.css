@@ -5,6 +5,7 @@
 .c-socialmedia {
   --socialmedia-link-color: var(--color-neutral-400);
   --socialmedia-interactive-color: var(--color-accent);
+  --socialmedia-icon-color: var(--color-text-highlight);
 
   list-style: none;
   margin: 0;

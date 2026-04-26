@@ -12,8 +12,8 @@
 }
 
 :where(.c-h1, .c-h2, .c-h3, .c-h4) {
-  font-weight: 500;
-  line-height: 1.32;
+  font-weight: 600;
+  line-height: 1.14;
   color: var(--color-text-highlight);
   text-wrap: balance;
 }
