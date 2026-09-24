@@ -8,6 +8,7 @@
   --footer-padding: clamp(42px, 1.3rem + 6.055vi, 108px);
 
   padding-block-start: var(--footer-padding);
+  border-block-start: 1px solid var(--color-border-primary);
 }
 
 .c-sitefooter__main {

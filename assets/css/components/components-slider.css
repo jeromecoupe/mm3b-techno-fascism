@@ -5,11 +5,13 @@
 .c-slider {
   --slider-gap: 18px;
   --slider-slide-maxsize: 300px;
-  --slider-buttons-bkg: var(--color-neutral-800);
+  --slider-slide-align: center;
+  --slider-buttons-size: 48px;
+  --slider-buttons-bkg: white;
   --slider-buttons-txt: var(--color-neutral-100);
   --slider-buttons-disabled-bkg: color-mix(
     var(--slider-buttons-bkg),
-    transparent 40%
+    transparent 50%
   );
   --slider-buttons-disabled-txt: color-mix(
     var(--slider-buttons-txt),
@@ -45,37 +47,41 @@
 }
 
 .c-slider__slide {
-  scroll-snap-align: start;
+  scroll-snap-align: var(--slider-slide-align);
   scroll-snap-stop: always;
 }
 
-.c-slider__track::scroll-button(*) {
-  position-anchor: --slider;
-  position: absolute;
-  position-area: block-end span-inline-start;
-  font-family: system-ui;
+@supports selector(::scroll-button(*)) {
+  .c-slider__track::scroll-button(*) {
+    position: absolute;
+    position-anchor: --slider;
+    font-family: system-ui;
+    z-index: 1;
 
-  margin-block-start: 6px;
-  cursor: pointer;
-  background-color: var(--slider-buttons-bkg);
-  color: var(--slider-buttons-txt);
-  border: none;
-  padding: 12px;
-}
+    cursor: pointer;
+    background-color: var(--slider-buttons-bkg);
+    color: var(--slider-buttons-txt);
+    border: none;
+    block-size: var(--slider-buttons-size);
+    inline-size: var(--slider-buttons-size);
+    border-radius: var(--radius-pill);
+  }
 
-.c-slider__track::scroll-button(inline-end) {
-  content: "→" / "next";
-  border-radius: 0 3px 3px 0;
-}
+  .c-slider__track::scroll-button(inline-end) {
+    content: "→" / "next";
+    position-area: center span-inline-start;
+    translate: calc(var(--slider-gap) * -1) 0;
+  }
 
-.c-slider__track::scroll-button(inline-start) {
-  content: "←" / "previous";
-  translate: calc(-100% - 1px) 0;
-  border-radius: 3px 0 0 3px;
-}
+  .c-slider__track::scroll-button(inline-start) {
+    content: "←" / "previous";
+    position-area: center span-inline-end;
+    translate: var(--slider-gap) 0;
+  }
 
-.c-slider__track::scroll-button(*):disabled {
-  cursor: not-allowed;
-  background-color: var(--slider-buttons-disabled-bkg);
-  color: var(--slider-buttons-disabled-txt);
+  .c-slider__track::scroll-button(*):disabled {
+    cursor: not-allowed;
+    background-color: var(--slider-buttons-disabled-bkg);
+    color: var(--slider-buttons-disabled-txt);
+  }
 }

@@ -23,6 +23,8 @@
 .c-techceo__media {
   position: relative;
   z-index: 1;
+  overflow: clip;
+  border-radius: var(--radius);
 }
 
 .c-techceo__media::before {

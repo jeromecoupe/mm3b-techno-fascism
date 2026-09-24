@@ -1,9 +1,0 @@
-/* ==============================================
-=lead
-============================================== */
-
-.c-lead {
-  font-size: var(--fontsize-500);
-  color: var(--color-text-highlight);
-  line-height: 1.38;
-}

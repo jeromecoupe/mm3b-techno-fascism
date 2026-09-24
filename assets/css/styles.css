@@ -2,7 +2,7 @@
 
 /* SETTINGS */
 @import "settings/settings-fonts.css" layer(settings);
-@import "settings/settings-grid.css" layer(settings);
+@import "settings/settings-radius.css" layer(settings);
 @import "settings/settings-colors.css" layer(settings);
 
 /* BASE */
@@ -30,7 +30,6 @@
 @import "components/components-slider.css" layer(components);
 @import "components/components-techceo.css" layer(components);
 @import "components/components-accordion.css" layer(components);
-@import "components/components-lead.css" layer(components);
 @import "components/components-scrolltrigger-animations.css" layer(components);
 @import "components/components-sitefooter.css" layer(components);
 @import "components/components-socialmedia.css" layer(components);

@@ -23,15 +23,18 @@
     --dyptich-gap: 18px;
 
     grid-template-columns: repeat(12, minmax(0, 1fr));
-    grid-template-areas: ". a a a a a . b b b b b";
+    grid-template-areas: "a a a a a . b b b b b .";
   }
 }
 
-.c-dyptich__text {
+.c-dyptich__media {
   grid-area: a;
+
+  border-radius: var(--radius);
+  overflow: clip;
 }
 
-.c-dyptich__media {
+.c-dyptich__text {
   grid-area: b;
 }
 

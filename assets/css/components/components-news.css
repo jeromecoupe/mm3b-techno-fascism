@@ -18,6 +18,8 @@
 .c-news__media {
   position: relative;
   align-self: start;
+  border-radius: var(--radius);
+  overflow: clip;
 }
 
 .c-news__media::before {
