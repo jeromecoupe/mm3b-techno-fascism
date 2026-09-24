@@ -8,11 +8,11 @@
   --slider-slide-align: center;
   --slider-buttons-size: 48px;
   --slider-buttons-bkg: white;
-  --slider-buttons-txt: var(--color-neutral-100);
-  --slider-buttons-disabled-bkg: color-mix(
+  --slider-buttons-bkg-disabled: color-mix(
     var(--slider-buttons-bkg),
     transparent 50%
   );
+  --slider-buttons-txt: var(--color-neutral-100);
   --slider-buttons-disabled-txt: color-mix(
     var(--slider-buttons-txt),
     white 30%
@@ -52,6 +52,10 @@
 }
 
 @supports selector(::scroll-button(*)) {
+  .c-slider__track {
+    scrollbar-width: none;
+  }
+
   .c-slider__track::scroll-button(*) {
     position: absolute;
     position-anchor: --slider;
@@ -81,7 +85,7 @@
 
   .c-slider__track::scroll-button(*):disabled {
     cursor: not-allowed;
-    background-color: var(--slider-buttons-disabled-bkg);
+    background-color: var(--slider-buttons-bkg-disabled);
     color: var(--slider-buttons-disabled-txt);
   }
 }
