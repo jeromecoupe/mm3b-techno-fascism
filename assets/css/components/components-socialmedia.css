@@ -3,9 +3,8 @@
 ============================================== */
 
 .c-socialmedia {
-  --socialmedia-link-color: var(--color-neutral-400);
+  --socialmedia-link-color: var(--color-txt-highlight);
   --socialmedia-interactive-color: var(--color-accent);
-  --socialmedia-icon-color: var(--color-text-highlight);
 
   list-style: none;
   margin: 0;
